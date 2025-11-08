@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calidad de Software</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  </head>
+
+  <body>
+    <header>
+      <div class="title-bar">
+        <h1>ACES</h1>
+        <p>Aplicativo de Calidad de Software</p>
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-left">
+          <!-- 🏠 Inicio -->
+          <li class="home-icon">
+            <a href="#" data-section="inicio" class="active-link" title="Inicio">
+              <img src="/home.png" alt="Inicio" />
+            </a>
+          </li>
+        </ul>
+
+        <ul class="nav-right">
+
+          <li><a href="#" data-section="normas">Modelos Y Normas</a></li>
+          <li><a href="#" data-section="estandares">Estándares</a></li>
+          
+          <li><a href="#" data-section="codigo">Código y programación</a></li>
+          <li><a href="#" data-section="pruebas">Pruebas y evaluación</a></li>
+          <li><a href="#" data-section="conclusiones">Conclusiones</a></li>
+          <li><a href="#" data-section="recomendaciones">Recomendaciones</a></li>
+          <li><a href="#" data-section="modelo">Modelo de Evaluación</a></li>
+        </ul>
+      </nav>
+      
+    </header>
+
+    <main>
+      <!-- 🏠 SECCIÓN INICIO -->
+      <section id="inicio" class="section active">
+        <h1>Calidad del Software: Fundamentos y Aplicaciones</h1>
+        <p>
+            La <b>calidad del software</b> es un conjunto de características que determinan el grado en que un producto 
+            cumple con los <b>requisitos, expectativas y necesidades de los usuarios</b>. 
+            Más allá de solo funcionar correctamente, un software de calidad busca ser 
+            <b>confiable, eficiente, fácil de usar, seguro y mantenible</b>.
+        </p>
+
+        <p>
+            En el desarrollo de proyectos, garantizar la <b>calidad del software</b> es esencial para ofrecer 
+            soluciones tecnológicas duraderas, reducir errores y mejorar la satisfacción del usuario. 
+            Este aplicativo tiene como objetivo <b>explicar los principios, características y procesos</b> 
+            relacionados con la calidad del software, destacando su importancia dentro del 
+            <b>ciclo de vida del desarrollo</b> y su impacto en la <b>gestión de proyectos tecnológicos</b>.
+        </p>
+
+        <h2>Dimensiones de la Calidad</h2>
+        <ul class="info-list">
+          <li><b>Calidad del proceso:</b> Evalúa la eficacia y madurez de las metodologías utilizadas (CMMI, ISO 9001).</li>
+          <li><b>Calidad del producto:</b> Analiza atributos como funcionalidad, fiabilidad, usabilidad, eficiencia, mantenibilidad y portabilidad (ISO/IEC 25010).</li>
+        </ul>
+
+        <h2>Ciclo de Vida del Software</h2>
+        <ul class="info-list">
+          <li><b>Requisitos:</b> La calidad comienza con una buena definición de necesidades.</li>
+          <li><b>Diseño:</b> Arquitecturas que garanticen atributos de calidad.</li>
+          <li><b>Implementación:</b> Código limpio y conforme a estándares.</li>
+          <li><b>Pruebas:</b> Verificación y validación constantes.</li>
+          <li><b>Mantenimiento:</b> Actualizaciones sin afectar la estabilidad.</li>
+        </ul>
+
+        <h2>Factores de Calidad (ISO/IEC 25010)</h2>
+        <ul class="info-list">
+          <li><b>Funcionalidad:</b> Cumple con lo que el usuario necesita.</li>
+          <li><b>Seguridad:</b> Protege la información contra accesos no autorizados.</li>
+          <li><b>Eficiencia:</b> Usa los recursos de manera óptima.</li>
+          <li><b>Usabilidad:</b> Fácil de usar y aprender.</li>
+          <li><b>Compatibilidad:</b> Intercambia información con otros sistemas.</li>
+          <li><b>Mantenibilidad:</b> Se modifica fácilmente sin errores.</li>
+          <li><b>Portabilidad:</b> Funciona en distintos entornos.</li>
+          <li><b>Fiabilidad:</b> Mantiene su funcionamiento a lo largo del tiempo.</li>
+        </ul>
+
+        <h2>Importancia de la Calidad</h2>
+        <ul class="info-list">
+          <li>🔹 <b>Reducción de errores:</b> Menos fallos tras la entrega.</li>
+          <li>🔹 <b>Mejor experiencia de usuario:</b> Mayor satisfacción y confianza.</li>
+          <li>🔹 <b>Mantenimiento eficiente:</b> Facilita mejoras y nuevas funciones.</li>
+          <li>🔹 <b>Reputación organizacional:</b> Mejora la imagen de la empresa.</li>
+          <li>🔹 <b>Reducción de costos:</b> Menos soporte técnico y correcciones.</li>
+        </ul>
+
+        <h1>Aplicación en Entornos Educativos</h1>
+        <p>
+            La <b>calidad del software</b> en proyectos educativos es crucial para garantizar que las herramientas tecnológicas apoyen efectivamente el aprendizaje y la gestión académica. Algunos ejemplos de su aplicación:
+        </p>
+
+        <ul class="info-list">
+            <li><b>Plataformas de gestión educativa:</b> Un software de calidad permite administrar calificaciones, asistencia y contenidos sin errores, asegurando confiabilidad para docentes y estudiantes.</li>
+            
+            <li><b>Entornos de aprendizaje virtual (LMS):</b> La usabilidad y eficiencia garantizan que los estudiantes puedan acceder a materiales, realizar evaluaciones y comunicarse con los profesores sin inconvenientes.</li>
+            
+            <li><b>Aplicaciones interactivas educativas:</b> Un código limpio y seguro evita fallos que podrían afectar la experiencia de aprendizaje o la integridad de los datos de los usuarios.</li>
+            
+            <li><b>Proyectos escolares y universitarios:</b> Aplicar buenas prácticas desde el inicio enseña a los estudiantes la importancia de desarrollar software confiable y sostenible en entornos reales.</li>
+        </ul>
+
+
+        <h2>Estrategias para Asegurar la Calidad</h2>
+        <ul class="info-list">
+          <li><b>Planificación:</b> Definir objetivos y métricas desde el inicio.</li>
+          <li><b>Verificación continua:</b> Revisiones de código y pruebas unitarias.</li>
+          <li><b>Validación con usuarios:</b> Retroalimentación real y mejoras constantes.</li>
+          <li><b>Mejora continua:</b> Analizar métricas y aplicar acciones correctivas.</li>
+        </ul>
+
+        <!-- 🔹 Referencias bibliográficas -->
+      <div class="referencias">
+        <h2>Referencias</h2>
+        <p>
+          Pressman, R. S., & Maxim, B. R. (2021). <i>Ingeniería de software: Un enfoque práctico</i> (A. V. R. Elizondo, Trad.). Catálogo Digital CUN.
+        </p>
+        <p>
+          Abuchar Porras, A. (2023). <i>Metodologías ágiles para el desarrollo de software.</i> Catálogo Digital CUN.
+        </p>
+        <p>
+          Piattini Velthuis, M. G., & García Rubio, F. O. (2019). <i>Medición de software.</i> Catálogo Digital CUN.
+        </p>
+      </div>
+
+        
+      </section>
+
+      <!-- Secciones vacías -->
+      <section id="normas" class="section">
+  <h1>Modelos y Normas Internacionales de Calidad del Software</h1>
+
+  <p>
+    La calidad del software es esencial para garantizar productos confiables, seguros y eficientes. 
+    Los modelos y normas internacionales de calidad definen principios, metodologías y criterios 
+    que aseguran la excelencia tanto en los procesos de desarrollo como en los productos finales.
+  </p>
+
+  <p>
+    Estos estándares permiten <strong>evaluar, certificar y mejorar</strong> las prácticas de ingeniería 
+    de software, ofreciendo un lenguaje común para la gestión de calidad en organizaciones de todo el mundo.
+  </p>
+
+  <h2>Principales Modelos y Normas de Calidad</h2>
+
+  <ul class="info-list">
+    <li>
+      <strong>ISO/IEC 25010 – Estándar de Calidad del Producto Software:</strong> 
+      Define características de calidad como funcionalidad, eficiencia, usabilidad, seguridad, 
+      mantenibilidad y portabilidad.  
+      <em>Norma internacional para evaluar la calidad del producto software.</em>
+    </li>
+
+    <li>
+      <strong>ISO/IEC 12207 – Estándar del Ciclo de Vida del Software:</strong> 
+      Establece procesos y tareas que deben realizarse desde la concepción del software hasta su retiro.  
+      <em>Norma internacional sobre procesos del ciclo de vida del software.</em>
+    </li>
+
+    <li>
+      <strong>CMMI (Capability Maturity Model Integration):</strong> 
+      Evalúa la madurez de los procesos de desarrollo en cinco niveles: inicial, gestionado, definido, 
+      cuantitativamente gestionado y optimizado.  
+      <em>Modelo de madurez y mejora de procesos.</em>
+    </li>
+
+    <li>
+      <strong>ISO/IEC 25000 (SQuaRE):</strong> 
+      Integra modelos, métricas y requisitos de calidad en un marco unificado, facilitando la 
+      evaluación y medición de la calidad del software.  
+      <em>Norma base para la familia de estándares de calidad de software.</em>
+    </li>
+
+    <li>
+      <strong>ISO 9001 – Sistema de Gestión de Calidad:</strong> 
+      Aplicable a cualquier tipo de industria. En software, se usa para gestionar y controlar la calidad 
+      en los procesos de desarrollo y servicios TI.  
+      <em>Norma genérica de gestión de calidad aplicable al desarrollo de software.</em>
+    </li>
+
+    <li>
+      <strong>IEEE 730 – Norma de Aseguramiento de la Calidad del Software:</strong> 
+      Define los requisitos para elaborar y ejecutar planes de aseguramiento de calidad en proyectos 
+      de software.  
+      <em>Norma específica para planes de aseguramiento de la calidad.</em>
+    </li>
+
+    <li>
+      <strong>SPICE / ISO 15504 – Mejora y Evaluación de Procesos:</strong> 
+      Permite evaluar la capacidad de los procesos, identificar áreas de mejora y establecer objetivos 
+      medibles.  
+      <em>Estándar de evaluación y mejora de procesos de software.</em>
+    </li>
+  </ul>
+
+  <h1>Aplicación en Entornos Educativos y Ambientes Reales</h1>
+  
+  <p>
+    En entornos educativos, la implementación de <b>normas de calidad</b> permite que los proyectos de software, como plataformas de gestión académica o aulas virtuales, sean confiables, seguras y fáciles de usar, asegurando que docentes y estudiantes puedan interactuar con el sistema sin errores ni interrupciones. Por ejemplo, aplicar <b>ISO/IEC 25010</b> ayuda a garantizar la usabilidad y mantenibilidad de un LMS (Learning Management System), mientras que <b>CMMI</b> facilita que los procesos de desarrollo sigan estándares claros y reproducibles.
+  </p>
+
+  <p>
+    En ambientes reales, como empresas o servicios tecnológicos, estas normas aseguran que el software cumpla con requisitos funcionales, seguridad y eficiencia, mejorando la satisfacción del usuario final y facilitando certificaciones para mercados internacionales. La aplicación de <b>IEEE 730</b> o <b>SPICE/ISO 15504</b> permite establecer planes de aseguramiento de calidad y medir la madurez de los procesos, reduciendo fallos críticos y optimizando recursos durante el desarrollo y mantenimiento del software.
+  </p>
+
+  <h2>Beneficios de Implementar Normas de Calidad</h2>
+
+  <ul class="info-list">
+    <li><strong>Mejora técnica:</strong> reduce defectos y fallos en el software, mejorando la experiencia del usuario.</li>
+    <li><strong>Satisfacción del cliente:</strong> aumenta la confianza y fidelización.</li>
+    <li><strong>Competitividad:</strong> facilita certificaciones y acceso a mercados globales.</li>
+    <li><strong>Mejora continua:</strong> fomenta una cultura organizacional orientada a la calidad.</li>
+  </ul>
+
+  
+
+  <h2>Conclusión</h2>
+
+  <p>
+    Los modelos y normas internacionales como <strong>ISO/IEC 25010, ISO/IEC 12207, CMMI, ISO 9001, IEEE 730</strong> y 
+    <strong>SPICE/ISO 15504</strong> proporcionan marcos sólidos y verificables para garantizar la calidad del software.
+  </p>
+
+  <p>
+    Su aplicación promueve la mejora continua, la eficiencia en los procesos y la satisfacción del usuario final.
+  </p>
+  
+
+  <div class="referencias">
+    <h2>Referencias</h2>
+    <p>
+        Pressman, R. S., & Maxim, B. R. (2021). <em>Ingeniería de software: Un enfoque práctico.</em> Catálogo Digital CUN.<br>
+        Abuchar Porras, A. (2023). <em>Metodologías ágiles para el desarrollo de software.</em> Catálogo Digital CUN.<br>
+        Piattini Velthuis, M. G., & García Rubio, F. O. (2019). <em>Medición de software.</em> Catálogo Digital CUN.
+    </p>
+  </div>
+  
+
+  
+</section>
+
+
+      <section id="estandares" class="section">
+  <h1>Estándares de Calidad del Software</h1>
+    <p>
+        Antes de abordar los estándares de calidad del software, es necesario comprender la 
+        importancia de la gestión de calidad, ya que esta constituye la base sobre la cual 
+        se aplican dichos estándares. La gestión de la calidad del software permite establecer 
+        procesos, políticas y controles que aseguran el cumplimiento de los requisitos del 
+        proyecto y la satisfacción del cliente. Sin una gestión adecuada, los estándares perderían 
+        su efectividad, ya que no existiría un marco organizado que garantice su correcta 
+        implementación y seguimiento.
+    </p>
+
+  <p>
+    La gestión de la calidad del software es un componente esencial del desarrollo moderno, 
+    ya que permite garantizar productos confiables, eficientes y sostenibles. 
+    Su aplicación reduce costos, mejora los tiempos de entrega y asegura la satisfacción del cliente.
+  </p>
+
+  <h2>Gestión de Calidad del Software</h2>
+  <p>
+    La gestión de calidad integra procesos y protocolos que garantizan el cumplimiento de los 
+    requisitos funcionales y no funcionales del software. 
+    Comprende tres enfoques principales:
+  </p>
+
+  <ul class="info-list">
+    <li><strong>QA Management:</strong> enfoque estratégico que planifica y supervisa toda la cadena de valor del desarrollo.</li>
+    <li><strong>QA Assurance:</strong> enfoque preventivo que busca cumplir con los estándares de calidad antes de la entrega.</li>
+    <li><strong>QA Control:</strong> enfoque reactivo que detecta y corrige errores durante las pruebas.</li>
+  </ul>
+
+  <h2>Principales Estándares Internacionales</h2>
+  <ul class="info-list">
+    <li>
+      <strong>ISO 9001:</strong> Norma de gestión de la calidad aplicable a cualquier organización, 
+      establece los requisitos para implementar un <em>Sistema de Gestión de la Calidad (SGC)</em>.
+    </li>
+    <li>
+      <strong>ISO 10005:2018:</strong> Guía para elaborar y gestionar planes de calidad a lo largo del ciclo de vida del proyecto.
+    </li>
+    <li>
+      <strong>ISO/IEC 25000 (SQuaRE):</strong> Conjunto de normas que definen un marco de referencia 
+      para evaluar la calidad del producto software en ocho áreas, incluyendo funcionalidad, 
+      fiabilidad, usabilidad, seguridad y mantenibilidad.
+    </li>
+    <li>
+      <strong>ISO/IEC 33000 (SPICE):</strong> Estándar para la evaluación y mejora de los procesos 
+      de desarrollo de software, permitiendo medir su madurez y capacidad.
+    </li>
+    <li>
+      <strong>CMMI (Capability Maturity Model Integration):</strong> Modelo que evalúa y mejora 
+      la madurez de los procesos en el desarrollo de software.
+    </li>
+    <li>
+      <strong>ISO/IEC 12207:</strong> Norma que define los procesos del ciclo de vida del software, 
+      desde su concepción hasta su retirada.
+    </li>
+    <li>
+      <strong>IEEE 730-2002:</strong> Estándar que especifica los requisitos para los planes 
+      de aseguramiento de la calidad del software (SQAP).
+    </li>
+    <li>
+      <strong>ISO 5055:</strong> Norma orientada a la medición de debilidades críticas del software 
+      en aspectos como seguridad, confiabilidad, eficiencia y mantenibilidad.
+    </li>
+  </ul>
+
+  <h2>Automatización y Herramientas de Calidad</h2>
+  <p>
+    La automatización de procesos de QA (Quality Assurance) permite realizar pruebas más 
+    eficientes y consistentes, reduciendo errores humanos y optimizando tiempos. 
+    Las herramientas de <strong>gestión de datos de prueba (TDM)</strong> facilitan la recopilación 
+    y organización automática de información, mejorando la trazabilidad y el cumplimiento 
+    de requisitos legales en entornos de desarrollo.
+  </p>
+
+  <h1>Aplicación en Entornos Educativos y Ambientes Reales</h1>
+
+  <p>
+    En entornos educativos, la aplicación de <b>estándares de calidad</b> permite que los proyectos de software, como plataformas de gestión académica, aulas virtuales o sistemas de evaluación en línea, sean confiables, seguros y fáciles de usar. Por ejemplo, <b>ISO/IEC 25000</b> garantiza que un LMS cumpla con atributos de funcionalidad, usabilidad y mantenibilidad, mientras que <b>CMMI</b> asegura que los procesos de desarrollo sigan prácticas estructuradas y reproducibles, facilitando la entrega de proyectos educativos de alta calidad.
+  </p>
+
+  <p>
+    En ambientes reales, como empresas de tecnología o servicios TI, la implementación de normas como <b>ISO 9001</b>, <b>IEEE 730</b> o <b>SPICE/ISO 33000</b> asegura que el software cumpla con requisitos funcionales, seguridad y eficiencia, optimizando los procesos de desarrollo, reduciendo errores y aumentando la satisfacción del cliente. La automatización de pruebas y el uso de herramientas de <b>gestión de calidad</b> permiten medir la madurez de los procesos y garantizar que los productos tecnológicos entregados sean confiables y sostenibles.
+  </p>
+
+  <h2>Conclusión</h2>
+  <p>
+    Los estándares como <strong>ISO/IEC 25000, ISO 9001, CMMI, SPICE, IEEE 730</strong> y 
+    <strong>ISO 5055</strong> establecen las bases para un desarrollo de software de alta calidad. 
+    Su implementación promueve la eficiencia, la mejora continua y la confianza en los productos 
+    tecnológicos entregados.
+  </p>
+
+  <div class="referencias">
+    <h2>Referencias</h2>
+    <p>
+        Icaria Technology. (26 de abril de 2023). <em>La calidad del software y sus estándares más importantes.</em> Recuperado de 
+        <a href="https://icariatechnology.com/la-calidad-del-software-y-sus-estandares-mas-importantes/" target="_blank" rel="noopener noreferrer">
+            https://icariatechnology.com/la-calidad-del-software-y-sus-estandares-mas-importantes/
+        </a>
+    </p>
+
+  </div>
+
+  
+
+</section>
+
+<section id="codigo" class="section">
+  <h1>Calidad del Software en el Código y la Programación</h1>
+  
+  <p>
+    Antes de hablar de los estándares y metodologías de calidad, es importante entender 
+    que la base de todo software confiable está en la calidad de su código. 
+    La gestión de calidad comienza en la programación, pues un sistema solo será 
+    sostenible si su código es claro, eficiente y mantenible.
+  </p>
+
+  <h2>Concepto General</h2>
+  <p>
+    La calidad del software abarca tanto el producto como el proceso. 
+    Un código de calidad contribuye directamente al desempeño, la seguridad, 
+    la usabilidad y la mantenibilidad del sistema, garantizando un desarrollo 
+    eficiente y duradero.
+  </p>
+
+  <h2>¿Qué es la Calidad en el Código?</h2>
+  <p>
+    Se refiere al grado en que el código cumple con criterios de claridad, consistencia, 
+    eficiencia, seguridad y facilidad de mantenimiento. 
+    Un código limpio facilita la colaboración, reduce errores y mejora la evolución del software.
+  </p>
+
+  <h2>Características de un Código de Calidad</h2>
+  <ul>
+    <li><strong>Legible:</strong> nombres descriptivos, buena indentación y comentarios útiles.</li>
+    <li><strong>Modular:</strong> funciones pequeñas y específicas.</li>
+    <li><strong>Eficiente:</strong> uso óptimo de recursos.</li>
+    <li><strong>Seguro:</strong> manejo adecuado de errores y vulnerabilidades.</li>
+    <li><strong>Documentado:</strong> explica su funcionamiento y uso.</li>
+    <li><strong>Probado:</strong> incluye pruebas unitarias e integradas.</li>
+    <li><strong>Versionado:</strong> gestionado con herramientas como Git.</li>
+  </ul>
+
+  <h2>Principios Fundamentales del Código Limpio</h2>
+  <ul>
+    <li><strong>KISS:</strong> Mantén el código simple.</li>
+    <li><strong>DRY:</strong> Evita la duplicación de código.</li>
+    <li><strong>SOLID:</strong> Aplica principios de diseño orientado a objetos.</li>
+    <li><strong>YAGNI:</strong> No desarrolles funciones innecesarias.</li>
+    <li><strong>Refactorización continua:</strong> mejora sin alterar la funcionalidad.</li>
+  </ul>
+
+  <h1>Ejemplo Comparativo</h1>
+  <div class="codigo-ejemplo">
+    <pre><code class="language-python">
+# ❌ Código sin calidad:
+def c(x, y, z):
+    if z == 1: return x + y
+    elif z == 2: return x - y
+    elif z == 3: return x * y
+    else: return x / y
+    </code></pre>
+
+    <pre><code class="language-python">
+# ✅ Código con calidad:
+def calculate(x, y, operation):
+    """Performs a basic arithmetic operation between two numbers."""
+    operations = {
+        "add": lambda a, b: a + b,
+        "subtract": lambda a, b: a - b,
+        "multiply": lambda a, b: a * b,
+        "divide": lambda a, b: a / b if b != 0 else None
+    }
+    return operations.get(operation, lambda a, b: None)(x, y)
+    </code></pre>
+  </div>
+
+  <h1>Aplicación en Entornos Educativos y Ambientes Reales</h1>
+
+  <p>
+    En entornos educativos, un <b>código de calidad</b> asegura que los proyectos de software, como plataformas de gestión académica, aulas virtuales o aplicaciones de evaluación en línea, sean confiables, seguros y fáciles de usar. Por ejemplo, seguir <b>principios de código limpio</b> y aplicar <b>pruebas unitarias</b> garantiza que los sistemas educativos funcionen correctamente, facilitando el aprendizaje y la interacción entre estudiantes y docentes. La <b>documentación clara</b> y el <b>versionado</b> mediante herramientas como Git permiten que varios desarrolladores o equipos académicos colaboren de manera eficiente en proyectos escolares o universitarios.
+  </p>
+
+  <p>
+    En ambientes reales, como empresas de tecnología, startups o servicios de software, la <b>calidad del código</b> impacta directamente en la seguridad, el rendimiento y la mantenibilidad del producto. Aplicar <b>análisis estático</b>, <b>pruebas automatizadas</b> e <b>integración continua</b> reduce errores, mejora la eficiencia de los procesos y asegura que el software cumpla con los estándares exigidos por clientes y usuarios finales, garantizando productos sostenibles y confiables en escenarios profesionales y comerciales.
+  </p>
+
+
+  <h2>Herramientas para Asegurar la Calidad del Código</h2>
+  <ul>
+    <li><strong>Análisis estático:</strong> SonarQube, ESLint, Pylint.</li>
+    <li><strong>Testing:</strong> Jest, Mocha, PyTest, JUnit.</li>
+    <li><strong>Integración continua:</strong> Jenkins, Travis CI.</li>
+    <li><strong>Control de versiones:</strong> Git, GitHub, GitLab.</li>
+    <li><strong>Documentación:</strong> JSDoc, Doxygen, Sphinx.</li>
+  </ul>
+
+  <h2>Beneficios de la Calidad en el Código</h2>
+  <ul>
+    <li>Facilita el mantenimiento y reduce errores.</li>
+    <li>Mejora la colaboración entre desarrolladores.</li>
+    <li>Disminuye costos y tiempos de corrección.</li>
+    <li>Incrementa la seguridad y el rendimiento.</li>
+    <li>Aumenta la durabilidad del software a largo plazo.</li>
+  </ul>
+
+  <h2>Conclusión</h2>
+  <p>
+    Escribir código de calidad no es un lujo, sino una necesidad profesional. Invertir tiempo en buenas prácticas, pruebas y documentación asegura software estable, eficiente y sostenible, tanto en proyectos educativos como en ambientes reales, maximizando la confiabilidad y satisfacción de los usuarios.
+  </p>
+
+  <div class="referencias">
+    <h2>Referencias</h2>
+
+    <p>
+    GoDaddy. (2024). <em>Clean Code: Escribir programación limpia.</em> Recuperado de  
+    <a href="https://www.godaddy.com/resources/latam/desarrollo/clean-code-que-es" target="_blank" rel="noopener noreferrer">
+    https://www.godaddy.com/resources/latam/desarrollo/clean-code-que-es
+    </a>
+    </p>
+
+    <p>
+    Huenei. (2024). <em>7 Métricas Clave de Calidad de Código.</em> Recuperado de  
+    <a href="https://www.huenei.com/7-metricas-clave-de-calidad-de-codigo/" target="_blank" rel="noopener noreferrer">
+    https://www.huenei.com/7-metricas-clave-de-calidad-de-codigo/
+    </a>
+    </p>
+
+    <p>
+    IONOS. (2022). <em>Clean code: principios y ejemplos.</em> Recuperado de  
+    <a href="https://www.ionos.com/es-us/digitalguide/paginas-web/desarrollo-web/clean-code-que-es-el-codigo-limpio/" target="_blank" rel="noopener noreferrer">
+    https://www.ionos.com/es-us/digitalguide/paginas-web/desarrollo-web/clean-code-que-es-el-codigo-limpio/
+    </a>
+    </p>
+
+    <p>
+    Abstracta US. (2025). <em>Métricas de calidad de software.</em> Recuperado de  
+    <a href="https://es.abstracta.us/blog/metricas-de-calidad-de-software/" target="_blank" rel="noopener noreferrer">
+    https://es.abstracta.us/blog/metricas-de-calidad-de-software/
+    </a>
+    </p>
+
+  </div>
+
+  
+
+</section>
+
+
+      <section id="pruebas" class="section">
+  <h1>Pruebas y Evaluación del Software</h1>
+
+  <p>
+    Las <b>pruebas de software</b> son actividades diseñadas para identificar errores, verificar el cumplimiento de requisitos y garantizar la calidad de una aplicación antes de su implementación final. Forman parte fundamental del <b>aseguramiento de la calidad (QA)</b> y se integran en todas las etapas del ciclo de vida del desarrollo.
+  </p>
+
+  <h2>Ciclo de Vida del Testing</h2>
+  <ul class="info-list">
+    <li><b>Planificación:</b> Definición de la estrategia, alcance, objetivos y recursos.</li>
+    <li><b>Diseño:</b> Creación de casos de prueba, preparación de datos y criterios de evaluación.</li>
+    <li><b>Ejecución:</b> Validación del sistema, registro de resultados y comparación con expectativas.</li>
+    <li><b>Cierre:</b> Documentación de resultados y lecciones aprendidas.</li>
+  </ul>
+
+  <h2>Tipos de Pruebas</h2>
+  <ul class="info-list">
+    <li><b>Funcionales:</b> Verifican que el software cumpla con los requisitos especificados (manuales o automatizadas).</li>
+    <li><b>No Funcionales:</b> Evalúan rendimiento, seguridad, usabilidad y otros aspectos cualitativos del software.</li>
+  </ul>
+
+  <h1>Aplicación en Entornos Educativos y Ambientes Reales</h1>
+
+  <p>
+    En entornos educativos, las <b>pruebas de software</b> aseguran que las aplicaciones utilizadas en aulas virtuales, plataformas de gestión académica o sistemas de evaluación sean fiables, seguras y fáciles de usar. Por ejemplo, ejecutar <b>pruebas funcionales</b> y de <b>usabilidad</b> garantiza que los estudiantes puedan acceder a contenidos y realizar evaluaciones sin problemas, mientras que <b>pruebas de rendimiento</b> aseguran que la plataforma funcione correctamente incluso con muchos usuarios conectados simultáneamente. Además, aplicar metodologías como <b>TDD</b> o <b>BDD</b> en proyectos escolares permite que los estudiantes aprendan buenas prácticas de desarrollo desde etapas tempranas.
+  </p>
+
+  <p>
+    En ambientes reales, como empresas tecnológicas o servicios de software, la implementación de <b>pruebas automatizadas</b> y <b>análisis de desempeño</b> asegura que los productos cumplan con requisitos de seguridad, eficiencia y confiabilidad exigidos por los clientes. Herramientas como <b>Selenium</b>, <b>Postman</b> o <b>JMeter</b> permiten detectar errores críticos antes de la entrega, optimizando tiempos, reduciendo costos de mantenimiento y fortaleciendo la reputación de la empresa frente a usuarios y mercados profesionales.
+  </p>
+
+  <h2>Técnicas de Testing</h2>
+  <ul class="info-list">
+    <li><b>Caja Negra:</b> Evalúa entradas y salidas sin conocer el código interno.</li>
+    <li><b>Caja Blanca:</b> Analiza rutas de ejecución y estructura del código.</li>
+    <li><b>Testing Exploratorio:</b> Exploración libre basada en experiencia del tester.</li>
+    <li><b>TDD (Test Driven Development):</b> Desarrollo guiado por pruebas.</li>
+    <li><b>BDD (Behavior Driven Development):</b> Pruebas basadas en comportamiento usando lenguaje natural.</li>
+  </ul>
+
+  <h2>Herramientas Comunes</h2>
+  <ul class="info-list">
+    <li><b>Selenium:</b> Automatización de pruebas funcionales web.</li>
+    <li><b>JUnit:</b> Testing unitario en Java.</li>
+    <li><b>Postman:</b> Pruebas de APIs REST.</li>
+    <li><b>Cypress:</b> Pruebas end-to-end modernas.</li>
+    <li><b>JMeter:</b> Pruebas de rendimiento y carga.</li>
+    <li><b>Robot Framework:</b> Automatización con sintaxis legible y extensible.</li>
+  </ul>
+
+  <h2>Beneficios de las Pruebas</h2>
+  <ul class="info-list">
+    <li>Prevención de errores costosos.</li>
+    <li>Mejora de la experiencia del usuario.</li>
+    <li>Optimización del rendimiento y seguridad del software.</li>
+    <li>Reducción de costos de mantenimiento.</li>
+    <li>Fortalecimiento de la confiabilidad y reputación del producto.</li>
+  </ul>
+
+  <h2>Conclusión</h2>
+
+  <p>
+    Las <b>pruebas y la evaluación del software</b> son pilares fundamentales para garantizar la calidad en el desarrollo de aplicaciones, desde el código hasta los productos finales. Implementar buenas prácticas, metodologías y estándares internacionales no solo permite detectar errores y optimizar el rendimiento, sino que también asegura productos confiables, seguros y sostenibles.
+  </p>
+
+  <p>
+    En resumen, invertir tiempo en <b>pruebas, evaluación y gestión de calidad</b> no es solo una obligación profesional, sino una estrategia que maximiza la confiabilidad, seguridad y sostenibilidad del software, beneficiando tanto a los proyectos educativos como a los desarrollos en escenarios reales.
+  </p>
+
+
+  <div class="referencias">
+    <h2>Referencias</h2>
+    <p>
+        Pressman, R. S., & Maxim, B. R. (2021). <em>Ingeniería de software: Un enfoque práctico.</em> Catálogo Digital CUN.<br>
+        Abuchar Porras, A. (2023). <em>Metodologías ágiles para el desarrollo de software.</em> Catálogo Digital CUN.<br>
+        Piattini Velthuis, M. G., & García Rubio, F. O. (2019). <em>Medición de software.</em> Catálogo Digital CUN.
+    </p>
+  </div>
+  
+</section>
+
+
+<section id="conclusiones" class="section">
+  <h1>Conclusiones</h1>
+  <p>
+    La <b>calidad del software</b> es un factor determinante en el éxito de cualquier proyecto tecnológico. Asegurarla no solo implica cumplir con los requisitos funcionales, sino también garantizar la <b>eficiencia, seguridad, mantenibilidad y usabilidad</b> del sistema.  
+  </p>
+  <p>
+    Las pruebas de software, junto con prácticas de codificación limpia y el cumplimiento de estándares internacionales, permiten detectar errores tempranos, optimizar el rendimiento y asegurar la confiabilidad del producto final.  
+  </p>
+  <p>
+    En conjunto, la integración de procesos de calidad, pruebas rigurosas y buenas prácticas de desarrollo favorece la satisfacción del usuario, reduce costos de mantenimiento y fortalece la reputación de la organización en el mercado.
+  </p>
+</section>
+
+
+<section id="recomendaciones" class="section">
+  <h1>Recomendaciones</h1>
+  <ul class="info-list">
+    <li><b>Implementar pruebas desde el inicio:</b> Integrar testing y QA en todas las etapas del ciclo de desarrollo para detectar errores tempranamente.</li>
+    <li><b>Adoptar estándares de calidad:</b> Utilizar normas internacionales como ISO/IEC 25010, CMMI o IEEE 730 para guiar los procesos de desarrollo y evaluación.</li>
+    <li><b>Fomentar código limpio y documentado:</b> Promover prácticas como KISS, DRY y SOLID para mejorar mantenibilidad y colaboración entre equipos.</li>
+    <li><b>Capacitar al equipo en herramientas de testing:</b> Dominar herramientas como Selenium, JUnit, Postman o JMeter aumenta la eficiencia y cobertura de las pruebas.</li>
+    <li><b>Revisión y mejora continua:</b> Analizar métricas de calidad, retroalimentación de usuarios y resultados de pruebas para implementar mejoras constantes.</li>
+    <li><b>Priorizar la experiencia del usuario:</b> Asegurar que el software sea funcional, intuitivo y confiable contribuye a la aceptación y satisfacción del cliente.</li>
+  </ul>
+</section>
+
+<section id="modelo" class="section">
+  <h1>Modelo Avanzado de Evaluación de Calidad de Software</h1>
+  <p>
+    Este modelo calcula la calidad del software considerando cinco métricas ponderadas: 
+    <b>Legibilidad, Modularidad, Seguridad, Eficiencia y Pruebas</b>. Cada métrica tiene un peso según su importancia.
+  </p>
+
+  <form id="qualityForm">
+  <div class="form-field">
+    <label><i class="fas fa-project-diagram"></i> Nombre del proyecto</label>
+    <input type="text" name="proyecto" required>
+  </div>
+  <div class="form-field">
+    <label><i class="fas fa-eye"></i> Legibilidad (0-10)</label>
+    <input type="number" name="legibilidad" min="0" max="10" required>
+  </div>
+  <div class="form-field">
+    <label><i class="fas fa-cubes"></i> Modularidad (0-10)</label>
+    <input type="number" name="modularidad" min="0" max="10" required>
+  </div>
+  <div class="form-field">
+    <label><i class="fas fa-shield-alt"></i> Seguridad (0-10)</label>
+    <input type="number" name="seguridad" min="0" max="10" required>
+  </div>
+  <div class="form-field">
+    <label><i class="fas fa-bolt"></i> Eficiencia (0-10)</label>
+    <input type="number" name="eficiencia" min="0" max="10" required>
+  </div>
+  <div class="form-field">
+    <label><i class="fas fa-vial"></i> Pruebas (0-10)</label>
+    <input type="number" name="pruebas" min="0" max="10" required>
+  </div>
+</form>
+
+
+
+  <div id="resultado" style="margin-top:20px; font-weight:bold;"></div>
+
+  <div id="barraCalidad" style="margin-top:15px; background-color:#e0e0e0; border-radius:5px; width:100%; height:25px; display:none;">
+    <div id="progresoCalidad" style="height:100%; width:0%; background-color:#00c896; border-radius:5px; text-align:center; color:white; line-height:25px;"></div>
+</div>
+
+
+
+</section>
+
+
+</main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
